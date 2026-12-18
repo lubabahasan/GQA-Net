@@ -131,24 +131,6 @@ The datasets are not included in this repository. They are public and anonymised
 This is research code for the thesis. It is not a medical device and must not be used for
 diagnosis or treatment decisions.
 
-## Authors
-
-- Lubaba Hasan
-- Ekra Chowdhury Risha
-- Mehrin Rahman
-
-Supervisor: Professor Dr. Shah Murtaza Rashid Al Masud.
-Co-supervisor: Durjoy Mistry, Assistant Professor.
-Department of Computer Science and Engineering, University of Asia Pacific, Dhaka, Bangladesh.
-
-## Citation
-
-If you refer to this work, please cite the thesis (see [`CITATION.cff`](CITATION.cff)):
-
-> L. Hasan, E. C. Risha and M. Rahman, "A Controlled Evaluation of Hybrid Quantum-Classical Learning
-> for Heart Disease Detection," B.Sc. thesis, Department of Computer Science and Engineering,
-> University of Asia Pacific, Dhaka, Bangladesh, 2026.
-
 ## License
 
 The code is released under the MIT License (see [`LICENSE`](LICENSE)). The datasets keep their own licences.
