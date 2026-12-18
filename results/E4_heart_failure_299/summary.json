@@ -1,0 +1,119 @@
+{
+  "tests": {
+    "hybrid_vs_twin_auroc": {
+      "mean_diff": 0.014314880188275581,
+      "p": 0.3817984350025654
+    },
+    "hybrid_vs_hybrid_noent_auroc": {
+      "mean_diff": 0.03103936670945658,
+      "p": 0.029235110936717545
+    },
+    "hybrid_noent_vs_twin_auroc": {
+      "mean_diff": -0.016724486521181,
+      "p": 0.22855282202363014
+    }
+  },
+  "stability_kendall": {
+    "hybrid": 0.33333333333333337,
+    "hybrid_noent": 0.28969696969696973,
+    "twin": 0.37696969696969695
+  },
+  "group_consistency": {
+    "att_vs_ig_spearman": {
+      "hybrid": 0.453,
+      "hybrid_noent": 0.617,
+      "twin": 0.74
+    },
+    "att_vs_ig_kendall": {
+      "hybrid": 0.36,
+      "hybrid_noent": 0.527,
+      "twin": 0.647
+    },
+    "att_vs_ig_top1_match": {
+      "hybrid": 0.233,
+      "hybrid_noent": 0.467,
+      "twin": 0.567
+    },
+    "att_vs_ablation_spearman": {
+      "hybrid": 0.129,
+      "hybrid_noent": 0.207,
+      "twin": 0.434
+    },
+    "att_vs_ablation_kendall": {
+      "hybrid": 0.103,
+      "hybrid_noent": 0.18,
+      "twin": 0.372
+    },
+    "att_vs_ablation_top1_match": {
+      "hybrid": 0.233,
+      "hybrid_noent": 0.267,
+      "twin": 0.367
+    },
+    "ig_vs_ablation_spearman": {
+      "hybrid": 0.503,
+      "hybrid_noent": 0.459,
+      "twin": 0.494
+    },
+    "ig_vs_ablation_kendall": {
+      "hybrid": 0.429,
+      "hybrid_noent": 0.393,
+      "twin": 0.415
+    },
+    "ig_vs_ablation_top1_match": {
+      "hybrid": 0.467,
+      "hybrid_noent": 0.5,
+      "twin": 0.5
+    }
+  },
+  "hybrid_vs_twin_agreement": {
+    "spearman": 0.48333333333333334,
+    "kendall": 0.3648484848484849,
+    "top3_jaccard": 0.5066666666666666
+  },
+  "args": {
+    "data": null,
+    "uci": 519,
+    "sheet": null,
+    "sep": null,
+    "no_header": false,
+    "columns": null,
+    "site_col": null,
+    "preset": "heart_failure_clinical",
+    "target": null,
+    "positive": null,
+    "drop": null,
+    "zero_as_missing": null,
+    "categorical": null,
+    "numeric": null,
+    "max_cat_levels": 4,
+    "max_levels": 12,
+    "max_missing": 0.5,
+    "keep_duplicates": false,
+    "outcome_name": null,
+    "unit": "patients",
+    "expected": null,
+    "groups": null,
+    "n_groups": null,
+    "unassigned": "auto",
+    "max_qubits": 10,
+    "folds": 5,
+    "repeats": 2,
+    "seeds": 3,
+    "layers": 3,
+    "epochs": 60,
+    "lr": 0.01,
+    "batch": 32,
+    "ig_steps": 32,
+    "threshold": "auto",
+    "train_fractions": "0.25,0.5,1",
+    "bound_angles": false,
+    "noise": 0.0,
+    "track_energy": false,
+    "no_attention": false,
+    "shap": false,
+    "fast": false,
+    "inspect": false,
+    "out": "run_E5_heart_failure_519",
+    "report_only": false
+  }
+}

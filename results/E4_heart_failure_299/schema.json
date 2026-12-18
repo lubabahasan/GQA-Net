@@ -1,0 +1,72 @@
+{
+  "target": "death_event",
+  "target_rule": "death_event = 1",
+  "features": [
+    "age",
+    "anaemia",
+    "creatinine_phosphokinase",
+    "diabetes",
+    "ejection_fraction",
+    "high_blood_pressure",
+    "platelets",
+    "serum_creatinine",
+    "serum_sodium",
+    "sex",
+    "smoking"
+  ],
+  "numeric": [
+    "age",
+    "creatinine_phosphokinase",
+    "ejection_fraction",
+    "platelets",
+    "serum_creatinine",
+    "serum_sodium"
+  ],
+  "binary": {
+    "anaemia": "1",
+    "diabetes": "1",
+    "high_blood_pressure": "1",
+    "sex": "1",
+    "smoking": "1"
+  },
+  "categorical": {},
+  "groups": {
+    "Demographics": [
+      "age",
+      "sex",
+      "smoking"
+    ],
+    "Comorbidities": [
+      "anaemia",
+      "diabetes",
+      "high_blood_pressure"
+    ],
+    "Cardiac_function": [
+      "ejection_fraction",
+      "creatinine_phosphokinase"
+    ],
+    "Renal_electrolytes": [
+      "serum_creatinine",
+      "serum_sodium"
+    ],
+    "Blood": [
+      "platelets"
+    ]
+  },
+  "group_source": "preset heart_failure_clinical",
+  "expected": {
+    "age": "+",
+    "ejection_fraction": "-",
+    "serum_creatinine": "+",
+    "serum_sodium": "-"
+  },
+  "zero_as_missing": [],
+  "missing_flag": [],
+  "outcome": "death during follow-up",
+  "unit": "patients",
+  "dropped": {
+    "time": "dropped (--drop / preset)"
+  },
+  "preset": "heart_failure_clinical",
+  "site_col": null
+}

@@ -1,0 +1,119 @@
+{
+  "tests": {
+    "hybrid_vs_twin_auroc": {
+      "mean_diff": -0.00535542076445806,
+      "p": 0.42120361328125
+    },
+    "hybrid_vs_hybrid_noent_auroc": {
+      "mean_diff": -0.0062235922300981775,
+      "p": 0.33026123046875
+    },
+    "hybrid_noent_vs_twin_auroc": {
+      "mean_diff": 0.0008681714656401181,
+      "p": 0.5994873046875
+    }
+  },
+  "stability_kendall": {
+    "hybrid": 0.5054545454545454,
+    "hybrid_noent": 0.5345454545454545,
+    "twin": 0.5006060606060606
+  },
+  "group_consistency": {
+    "att_vs_ig_spearman": {
+      "hybrid": 0.693,
+      "hybrid_noent": 0.527,
+      "twin": 0.68
+    },
+    "att_vs_ig_kendall": {
+      "hybrid": 0.587,
+      "hybrid_noent": 0.413,
+      "twin": 0.6
+    },
+    "att_vs_ig_top1_match": {
+      "hybrid": 0.6,
+      "hybrid_noent": 0.333,
+      "twin": 0.733
+    },
+    "att_vs_ablation_spearman": {
+      "hybrid": 0.291,
+      "hybrid_noent": 0.345,
+      "twin": 0.729
+    },
+    "att_vs_ablation_kendall": {
+      "hybrid": 0.222,
+      "hybrid_noent": 0.281,
+      "twin": 0.634
+    },
+    "att_vs_ablation_top1_match": {
+      "hybrid": 0.2,
+      "hybrid_noent": 0.333,
+      "twin": 0.733
+    },
+    "ig_vs_ablation_spearman": {
+      "hybrid": 0.133,
+      "hybrid_noent": 0.323,
+      "twin": 0.469
+    },
+    "ig_vs_ablation_kendall": {
+      "hybrid": 0.108,
+      "hybrid_noent": 0.264,
+      "twin": 0.396
+    },
+    "ig_vs_ablation_top1_match": {
+      "hybrid": 0.333,
+      "hybrid_noent": 0.467,
+      "twin": 0.667
+    }
+  },
+  "hybrid_vs_twin_agreement": {
+    "spearman": 0.6224242424242425,
+    "kendall": 0.49818181818181817,
+    "top3_jaccard": 0.6133333333333333
+  },
+  "args": {
+    "data": "heart.csv",
+    "uci": null,
+    "sheet": null,
+    "sep": null,
+    "no_header": false,
+    "columns": null,
+    "site_col": null,
+    "preset": "heart_fedesoriano",
+    "target": null,
+    "positive": null,
+    "drop": null,
+    "zero_as_missing": null,
+    "categorical": null,
+    "numeric": null,
+    "max_cat_levels": 4,
+    "max_levels": 12,
+    "max_missing": 0.5,
+    "keep_duplicates": false,
+    "outcome_name": null,
+    "unit": "patients",
+    "expected": null,
+    "groups": null,
+    "n_groups": null,
+    "unassigned": "auto",
+    "max_qubits": 10,
+    "folds": 5,
+    "repeats": 1,
+    "seeds": 3,
+    "layers": 3,
+    "epochs": 60,
+    "lr": 0.01,
+    "batch": 32,
+    "ig_steps": 32,
+    "threshold": "auto",
+    "train_fractions": "1",
+    "bound_angles": false,
+    "noise": 0.01,
+    "track_energy": false,
+    "no_attention": false,
+    "shap": false,
+    "fast": false,
+    "inspect": false,
+    "out": "run_E6_noise",
+    "report_only": false
+  }
+}

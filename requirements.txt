@@ -1,0 +1,15 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+pennylane
+# Data loading
+openpyxl        # Excel files
+ucimlrepo       # --uci downloads (E4, E7)
+# Optional
+codecarbon      # --track_energy
+xgboost         # extra baseline in S3, skipped if missing
+shap            # --shap cross-check

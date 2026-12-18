@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite the thesis."
+title: "GQA-Net: A Controlled Evaluation of Hybrid Quantum-Classical Learning for Heart Disease Detection"
+type: software
+license: MIT
+date-released: 2026-12-18
+authors:
+  - given-names: Lubaba
+    family-names: Hasan
+  - given-names: Ekra Chowdhury
+    family-names: Risha
+  - given-names: Mehrin
+    family-names: Rahman
+preferred-citation:
+  type: thesis
+  title: "A Controlled Evaluation of Hybrid Quantum-Classical Learning for Heart Disease Detection"
+  authors:
+    - given-names: Lubaba
+      family-names: Hasan
+    - given-names: Ekra Chowdhury
+      family-names: Risha
+    - given-names: Mehrin
+      family-names: Rahman
+  institution:
+    name: "University of Asia Pacific, Department of Computer Science and Engineering"
+    city: Dhaka
+    country: BD
+  year: 2026
+  thesis-type: "B.Sc. thesis (CSE 400 Final Year Design Project)"

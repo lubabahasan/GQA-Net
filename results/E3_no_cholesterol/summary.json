@@ -1,0 +1,119 @@
+{
+  "tests": {
+    "hybrid_vs_twin_auroc": {
+      "mean_diff": -0.007098195472344937,
+      "p": 0.029325857758522034
+    },
+    "hybrid_vs_hybrid_noent_auroc": {
+      "mean_diff": -0.006482796773221089,
+      "p": 0.06666470877826214
+    },
+    "hybrid_noent_vs_twin_auroc": {
+      "mean_diff": -0.0006153986991238481,
+      "p": 0.685047073289752
+    }
+  },
+  "stability_kendall": {
+    "hybrid": 0.5822222222222221,
+    "hybrid_noent": 0.5407407407407407,
+    "twin": 0.591111111111111
+  },
+  "group_consistency": {
+    "att_vs_ig_spearman": {
+      "hybrid": 0.61,
+      "hybrid_noent": 0.583,
+      "twin": 0.617
+    },
+    "att_vs_ig_kendall": {
+      "hybrid": 0.5,
+      "hybrid_noent": 0.5,
+      "twin": 0.54
+    },
+    "att_vs_ig_top1_match": {
+      "hybrid": 0.833,
+      "hybrid_noent": 0.567,
+      "twin": 0.767
+    },
+    "att_vs_ablation_spearman": {
+      "hybrid": 0.506,
+      "hybrid_noent": 0.413,
+      "twin": 0.666
+    },
+    "att_vs_ablation_kendall": {
+      "hybrid": 0.428,
+      "hybrid_noent": 0.34,
+      "twin": 0.588
+    },
+    "att_vs_ablation_top1_match": {
+      "hybrid": 0.767,
+      "hybrid_noent": 0.367,
+      "twin": 0.733
+    },
+    "ig_vs_ablation_spearman": {
+      "hybrid": 0.567,
+      "hybrid_noent": 0.414,
+      "twin": 0.473
+    },
+    "ig_vs_ablation_kendall": {
+      "hybrid": 0.512,
+      "hybrid_noent": 0.347,
+      "twin": 0.422
+    },
+    "ig_vs_ablation_top1_match": {
+      "hybrid": 0.733,
+      "hybrid_noent": 0.5,
+      "twin": 0.767
+    }
+  },
+  "hybrid_vs_twin_agreement": {
+    "spearman": 0.7919191919191917,
+    "kendall": 0.6503703703703706,
+    "top3_jaccard": 0.59
+  },
+  "args": {
+    "data": "heart.csv",
+    "uci": null,
+    "sheet": null,
+    "sep": null,
+    "no_header": false,
+    "columns": null,
+    "site_col": null,
+    "preset": "heart_fedesoriano",
+    "target": null,
+    "positive": null,
+    "drop": "Cholesterol",
+    "zero_as_missing": null,
+    "categorical": null,
+    "numeric": null,
+    "max_cat_levels": 4,
+    "max_levels": 12,
+    "max_missing": 0.5,
+    "keep_duplicates": false,
+    "outcome_name": null,
+    "unit": "patients",
+    "expected": null,
+    "groups": null,
+    "n_groups": null,
+    "unassigned": "auto",
+    "max_qubits": 10,
+    "folds": 5,
+    "repeats": 2,
+    "seeds": 3,
+    "layers": 3,
+    "epochs": 60,
+    "lr": 0.01,
+    "batch": 32,
+    "ig_steps": 32,
+    "threshold": "auto",
+    "train_fractions": "1",
+    "bound_angles": false,
+    "noise": 0.0,
+    "track_energy": false,
+    "no_attention": false,
+    "shap": false,
+    "fast": false,
+    "inspect": false,
+    "out": "run_E4_no_cholesterol",
+    "report_only": false
+  }
+}

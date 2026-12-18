@@ -1,0 +1,108 @@
+{
+  "target": "HeartDisease",
+  "target_rule": "HeartDisease = 1",
+  "features": [
+    "Age",
+    "Sex",
+    "ChestPainType",
+    "RestingBP",
+    "Cholesterol",
+    "FastingBS",
+    "RestingECG",
+    "MaxHR",
+    "ExerciseAngina",
+    "Oldpeak",
+    "ST_Slope"
+  ],
+  "numeric": [
+    "Age",
+    "RestingBP",
+    "Cholesterol",
+    "MaxHR",
+    "Oldpeak"
+  ],
+  "binary": {
+    "Sex": "M",
+    "FastingBS": "1",
+    "ExerciseAngina": "Y"
+  },
+  "categorical": {
+    "ChestPainType": [
+      "ASY",
+      "NAP",
+      "ATA",
+      "TA"
+    ],
+    "RestingECG": [
+      "Normal",
+      "LVH",
+      "ST"
+    ],
+    "ST_Slope": [
+      "Flat",
+      "Up",
+      "Down"
+    ]
+  },
+  "groups": {
+    "Demographics": [
+      "Age",
+      "Sex"
+    ],
+    "Symptoms": [
+      "ChestPainType"
+    ],
+    "Metabolic_BP": [
+      "RestingBP",
+      "Cholesterol",
+      "FastingBS"
+    ],
+    "Resting_ECG": [
+      "RestingECG"
+    ],
+    "Exercise_test": [
+      "MaxHR",
+      "ExerciseAngina",
+      "Oldpeak",
+      "ST_Slope"
+    ]
+  },
+  "group_source": "preset heart_fedesoriano",
+  "expected": {
+    "Age": "+",
+    "Oldpeak": "+",
+    "MaxHR": "-",
+    "RestingBP": "+",
+    "Cholesterol": "+",
+    "Sex": [
+      "M",
+      "+"
+    ],
+    "FastingBS": "+",
+    "ExerciseAngina": [
+      "Y",
+      "+"
+    ],
+    "ChestPainType": [
+      "ASY",
+      "+"
+    ],
+    "ST_Slope": [
+      "Flat",
+      "+"
+    ]
+  },
+  "zero_as_missing": [
+    "Cholesterol",
+    "RestingBP"
+  ],
+  "missing_flag": [
+    "RestingBP",
+    "Cholesterol"
+  ],
+  "outcome": "heart disease",
+  "unit": "patients",
+  "dropped": {},
+  "preset": "heart_fedesoriano",
+  "site_col": null
+}

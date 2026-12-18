@@ -1,0 +1,89 @@
+{
+  "tests": {
+    "hybrid_vs_twin_auroc": {
+      "mean_diff": -0.0011016489023364163,
+      "p": 0.42795460671186447
+    },
+    "hybrid_vs_hybrid_noent_auroc": {
+      "mean_diff": 0.0024680660318542693,
+      "p": 0.7151329666376114
+    },
+    "hybrid_noent_vs_twin_auroc": {
+      "mean_diff": -0.0035697149341906856,
+      "p": 0.25363154442918634
+    }
+  },
+  "stability_kendall": {
+    "hybrid": 0.6484848484848484,
+    "hybrid_noent": 0.5903030303030302,
+    "twin": 0.7575757575757576
+  },
+  "group_consistency": {
+    "ig_vs_ablation_spearman": {
+      "hybrid": 0.752,
+      "hybrid_noent": 0.766,
+      "twin": 0.754
+    },
+    "ig_vs_ablation_kendall": {
+      "hybrid": 0.668,
+      "hybrid_noent": 0.687,
+      "twin": 0.667
+    },
+    "ig_vs_ablation_top1_match": {
+      "hybrid": 1.0,
+      "hybrid_noent": 0.967,
+      "twin": 1.0
+    }
+  },
+  "hybrid_vs_twin_agreement": {
+    "spearman": 0.8406060606060606,
+    "kendall": 0.7127272727272728,
+    "top3_jaccard": 0.7066666666666667
+  },
+  "args": {
+    "data": "heart.csv",
+    "uci": null,
+    "sheet": null,
+    "sep": null,
+    "no_header": false,
+    "columns": null,
+    "site_col": null,
+    "preset": "heart_fedesoriano",
+    "target": null,
+    "positive": null,
+    "drop": null,
+    "zero_as_missing": null,
+    "categorical": null,
+    "numeric": null,
+    "max_cat_levels": 4,
+    "max_levels": 12,
+    "max_missing": 0.5,
+    "keep_duplicates": false,
+    "outcome_name": null,
+    "unit": "patients",
+    "expected": null,
+    "groups": null,
+    "n_groups": null,
+    "unassigned": "auto",
+    "max_qubits": 10,
+    "folds": 5,
+    "repeats": 2,
+    "seeds": 3,
+    "layers": 3,
+    "epochs": 60,
+    "lr": 0.01,
+    "batch": 32,
+    "ig_steps": 32,
+    "threshold": "auto",
+    "train_fractions": "1",
+    "bound_angles": false,
+    "noise": 0.0,
+    "track_energy": true,
+    "no_attention": true,
+    "shap": false,
+    "fast": false,
+    "inspect": false,
+    "out": "run_E2_no_attention",
+    "report_only": false
+  }
+}

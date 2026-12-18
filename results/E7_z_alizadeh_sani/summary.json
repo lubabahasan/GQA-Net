@@ -1,0 +1,119 @@
+{
+  "tests": {
+    "hybrid_vs_twin_auroc": {
+      "mean_diff": -0.031537847697218416,
+      "p": 0.027741437777876854
+    },
+    "hybrid_vs_hybrid_noent_auroc": {
+      "mean_diff": 0.003433099807928808,
+      "p": 0.5291051845997572
+    },
+    "hybrid_noent_vs_twin_auroc": {
+      "mean_diff": -0.03497094750514722,
+      "p": 0.015655734686798057
+    }
+  },
+  "stability_kendall": {
+    "hybrid": 0.5330072210575355,
+    "hybrid_noent": 0.5242487770789657,
+    "twin": 0.5780107151176334
+  },
+  "group_consistency": {
+    "att_vs_ig_spearman": {
+      "hybrid": 0.513,
+      "hybrid_noent": 0.633,
+      "twin": 0.66
+    },
+    "att_vs_ig_kendall": {
+      "hybrid": 0.411,
+      "hybrid_noent": 0.567,
+      "twin": 0.589
+    },
+    "att_vs_ig_top1_match": {
+      "hybrid": 0.2,
+      "hybrid_noent": 0.367,
+      "twin": 0.367
+    },
+    "att_vs_ablation_spearman": {
+      "hybrid": 0.089,
+      "hybrid_noent": 0.0,
+      "twin": 0.475
+    },
+    "att_vs_ablation_kendall": {
+      "hybrid": 0.097,
+      "hybrid_noent": 0.009,
+      "twin": 0.394
+    },
+    "att_vs_ablation_top1_match": {
+      "hybrid": 0.233,
+      "hybrid_noent": 0.167,
+      "twin": 0.6
+    },
+    "ig_vs_ablation_spearman": {
+      "hybrid": 0.224,
+      "hybrid_noent": -0.03,
+      "twin": 0.177
+    },
+    "ig_vs_ablation_kendall": {
+      "hybrid": 0.199,
+      "hybrid_noent": -0.007,
+      "twin": 0.157
+    },
+    "ig_vs_ablation_top1_match": {
+      "hybrid": 0.367,
+      "hybrid_noent": 0.167,
+      "twin": 0.167
+    }
+  },
+  "hybrid_vs_twin_agreement": {
+    "spearman": 0.7336789276411917,
+    "kendall": 0.557791754018169,
+    "top3_jaccard": 0.18333333333333338
+  },
+  "args": {
+    "data": "zas/Z-Alizadeh sani dataset.xlsx",
+    "uci": null,
+    "sheet": null,
+    "sep": null,
+    "no_header": false,
+    "columns": null,
+    "site_col": null,
+    "preset": "z_alizadeh_sani",
+    "target": null,
+    "positive": null,
+    "drop": null,
+    "zero_as_missing": null,
+    "categorical": null,
+    "numeric": null,
+    "max_cat_levels": 4,
+    "max_levels": 12,
+    "max_missing": 0.5,
+    "keep_duplicates": false,
+    "outcome_name": null,
+    "unit": "patients",
+    "expected": null,
+    "groups": null,
+    "n_groups": null,
+    "unassigned": "auto",
+    "max_qubits": 10,
+    "folds": 5,
+    "repeats": 2,
+    "seeds": 3,
+    "layers": 3,
+    "epochs": 60,
+    "lr": 0.01,
+    "batch": 32,
+    "ig_steps": 32,
+    "threshold": "auto",
+    "train_fractions": "1",
+    "bound_angles": false,
+    "noise": 0.0,
+    "track_energy": false,
+    "no_attention": false,
+    "shap": false,
+    "fast": false,
+    "inspect": false,
+    "out": "run_E8_zalizadeh",
+    "report_only": false
+  }
+}
